@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./main2.css">
+    <title>H-W-27</title>
+</head>
+<body>
+    <div class="slider">
+         <div id="slider-list" class="slider__list">
+            <img class="slider__item" src="./images/licensed-image.jpeg" alt="">
+            <img class="slider__item" src="./images/licensed-image 2.jpeg" alt="">
+            <img class="slider__item" src="./images/licensed-image3.jpeg" alt="">
+            <img class="slider__item" src="./images/licensed-image4.jpeg" alt="">
+        </div>
+        <div id="slider-controls" class="slider__controls">
+            <button id="slider-play" class="slider__controls-btn--play">Play</button>
+            <button id="slider-prev" class="slider__controls-btn-next ">Next</button>
+            <button id="slider-next" class="slider__controls-btn-prev">Prev</button>
+            
+        </div>
+        <!-- <div id="slider-points" class="slider__points">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div> -->
+    </div>
+    <script
+    src="./main2.js"></script>
+    <script>
+        slider.init(
+        { container: ".slider", items: ".slider__item" },
+            { duration: 2000 }
+        );
+
+    </script>
+</body>
+</html>
