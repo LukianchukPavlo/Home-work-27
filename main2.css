@@ -36,6 +36,9 @@ button {
     
     
 }
+#slider-play {
+    width: 80px;
+}
 button:hover {
     background-color: greenyellow;
 }
